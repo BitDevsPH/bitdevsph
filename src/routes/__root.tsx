@@ -52,6 +52,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
     ],
     links: [
+      { rel: "icon", type: "image/jpeg", href: "/favicon.jpg" },
       { rel: "stylesheet", href: appCss },
       { rel: "alternate", type: "application/rss+xml", title: "BitDevsPH RSS Feed", href: "/api/rss" },
     ],
